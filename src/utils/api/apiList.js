@@ -1,0 +1,1 @@
+export const create_quick_booking_from_web = 'quickbooking/create_quick_booking_from_web';
