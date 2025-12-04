@@ -1,9 +1,8 @@
 //server global
-export let baseURL = 'https://api.eclean.dev/'
+export let baseURL = 'https://prereleasehue.eclean.dev/'
 
 const apiURLs = [
-    'https://api.eclean.dev/',
-    'https://apidanang.eclean.dev/'
+    'https://prereleasehue.eclean.dev/'
 ]
 
 let loginInstance = null;
